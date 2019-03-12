@@ -7,7 +7,7 @@
                 * Nguyen Huu Chi Dat - USTHBI8-040
 
 * A simple to-do list application, applying Scrum method
-* [Reference](https://itunes.apple.com/vn/app/simple-todo-list-1-task-list/id10$
+* [Reference](https://itunes.apple.com/vn/app/simple-todo-list-1-task-list/id10$)
 * Coding language: Java with framework Maven
 * Role Assignments:
         * Pham Thi Ngoc Mai: Product Owner, Scrum Team's member
